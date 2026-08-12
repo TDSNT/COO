@@ -9,6 +9,9 @@
 
   <title>TDSNT_윤아님명함</title>
 
+  <!-- Favicon -->
+  <link rel="icon" href="./favicon.ico">
+
   <!-- QR Code Library -->
   <script
     src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"
@@ -255,62 +258,41 @@
     .logo {
       position: relative;
 
-      width: 62px;
-      height: 62px;
+      width: 82px;
+      height: 82px;
 
       margin: 0 auto 18px;
 
       display: grid;
       place-items: center;
 
-      border: 1px solid rgba(255,255,255,.7);
+      background: transparent;
 
-      background:
-        linear-gradient(
-          145deg,
-          rgba(255,255,255,.12),
-          rgba(255,255,255,.015)
-        );
-
-      box-shadow:
-        0 0 30px rgba(255,255,255,.04),
-        inset 0 0 20px rgba(255,255,255,.025);
-
-      transform: rotate(30deg);
+      filter:
+        drop-shadow(0 0 18px rgba(0,180,255,.12));
 
       animation: logoFloat 5s ease-in-out infinite;
     }
 
-    .logo::before {
-      content: "";
+    .logo img {
+      display: block;
 
-      position: absolute;
-      inset: 7px;
+      width: 82px;
+      height: 82px;
 
-      border: 1px solid rgba(255,255,255,.18);
-    }
+      object-fit: contain;
 
-    .logo span {
-      position: relative;
-
-      transform: rotate(-30deg);
-
-      color: #fff;
-
-      font-size: 24px;
-      font-weight: 900;
-
-      letter-spacing: -4px;
-      text-shadow: 0 0 20px rgba(255,255,255,.25);
+      user-select: none;
+      -webkit-user-drag: none;
     }
 
     @keyframes logoFloat {
       0%, 100% {
-        transform: rotate(30deg) translateY(0);
+        transform: translateY(0);
       }
 
       50% {
-        transform: rotate(30deg) translateY(-3px);
+        transform: translateY(-3px);
       }
     }
 
@@ -733,6 +715,16 @@
         font-size: 7px;
       }
 
+      .logo {
+        width: 72px;
+        height: 72px;
+      }
+
+      .logo img {
+        width: 72px;
+        height: 72px;
+      }
+
       .company {
         font-size: 16px;
         letter-spacing: 4px;
@@ -936,9 +928,12 @@
 
         <div
           class="logo"
-          aria-label="회사 로고"
+          aria-label="TDS 회사 로고"
         >
-          <span>N</span>
+          <img
+            src="./tds-logo.png"
+            alt="TDS 로고"
+          >
         </div>
 
         <div class="company">
